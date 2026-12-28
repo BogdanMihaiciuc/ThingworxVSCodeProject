@@ -1,3 +1,9 @@
+# 28 Dec 2026
+
+Adds support for json entities in the push/pull commands.
+
+Fixes an issue where binding values of type `STRING<enum>` did not work in mashups.
+
 # 10 Nov 2026
 
 Fixes an issue where data export widgets and data export functions defined in typescript mashups did not work at runtime.
